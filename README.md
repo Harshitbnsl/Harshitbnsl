@@ -11,6 +11,7 @@ I build scalable backend services, enterprise web applications, and practical In
 - **Backend:** TypeScript, Node.js, NestJS, Java, Apache Kafka, MikroORM
 - **Frontend:** React.js, JavaScript, HTML/CSS, Progressive Web Apps (PWAs)
 - **Data & Infra:** PostgreSQL, MongoDB, Redis, Firebase, GitHub Actions, IBM StreamSets
+- **AI & Workflows:** GitHub Copilot, Antigravity, AI-Assisted Development, Prompt Engineering
 
 ## Featured Projects
 
